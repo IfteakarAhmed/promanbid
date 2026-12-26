@@ -59,8 +59,8 @@ The database is Supabase Postgres in Singapore. The server functions run on Verc
 
 ## Export and delete
 
-- **Export everything:** `GET /api/workspace` returns the workspace as JSON. In the demo it returns only your own cases plus the shared sample library.
+- **Export everything:** `GET /api/workspace` returns the workspace as JSON. In the demo it returns only what you added in your session.
 - **Delete one case:** use Delete on the case. Its requirements, answers, tasks and comments go with it.
-- **Delete approved answers:** open Answer memory in the workspace and remove any entry.
+- **Delete approved answers:** open "Your data" on the workspace start page and delete any entry under "From your approved answers".
 - **Delete a real workspace:** an admin can erase it. The audit entries stay.
 - **Reset the demo:** the reset button removes everything you added in this session.

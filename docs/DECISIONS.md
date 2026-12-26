@@ -8,3 +8,5 @@
 - Addenda are compared by code, not a model, so they never use the four-call budget.
 - Demo cases older than 24 hours are deleted when a new demo session starts.
 - Real workspaces have one login in this build. Teammates are named owners, not separate accounts.
+- With both AI providers down, the rule-based drafter cites an item only when it covers at least 60% of the distinctive words in the requirement. An early test let a trade licence stand in for a radio licence.
+- `/prompt` is stored in a public repository as the brief asks. It holds variable names but no values.

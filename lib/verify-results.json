@@ -1,1 +1,38 @@
-{ "ran_at": null, "claims": {} }
+{
+  "ran_at": "2026-12-26T11:37:54.478Z",
+  "base": "https://promanbid.vercel.app",
+  "claims": {
+    "F1": {
+      "pass": true,
+      "detail": "3 of 3 checks passed."
+    },
+    "F2": {
+      "pass": true,
+      "detail": "3 of 3 checks passed."
+    },
+    "F3": {
+      "pass": true,
+      "detail": "3 of 3 checks passed."
+    },
+    "F4": {
+      "pass": true,
+      "detail": "3 of 3 checks passed."
+    },
+    "F5": {
+      "pass": true,
+      "detail": "4 of 4 checks passed."
+    },
+    "F6": {
+      "pass": true,
+      "detail": "3 of 3 checks passed."
+    },
+    "F7": {
+      "pass": true,
+      "detail": "5 of 5 checks passed."
+    },
+    "F8": {
+      "pass": true,
+      "detail": "5 of 5 checks passed."
+    }
+  }
+}

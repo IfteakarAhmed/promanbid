@@ -7,9 +7,11 @@ import type { Conflict, Critic, Evidence, Gap, ReqType, Requirement } from "./ty
 type NewReq = Omit<Requirement, "id" | "rfp_id" | "previous_text" | "reviewed_at" | "source">;
 
 export function classify(s: string): ReqType {
-  if (/\(\s*\d+\s*(points|%)|\b\d+ points\b|weight/i.test(s)) return "Scored";
+  if (/\(\s*\d+\s*(points|%|marks)|weight(ed|ing)?\b.*\d/i.test(s)) return "Scored";
   if (/\bpages?\b|font|single pdf|\bA4\b|in english|পৃষ্ঠা/i.test(s)) return "Format";
-  if (/upload|no later than|deadline|portal|signed|sealed|copies|be received|জমা/i.test(s)) return "Submission";
+  // "valid on the submission deadline" describes a certificate, so holding rules are checked before submission words.
+  if (/\b(hold|own|employ|certificate|licen[cs]e|insurance|permit)\b|লাইসেন্স|সনদ/i.test(s)) return "Mandatory";
+  if (/upload|no later than|portal|signed|sealed|copies|be received|শেষ সময়|শেষ সময়/i.test(s)) return "Submission";
   return "Mandatory";
 }
 export function rulesRequirements(text: string): RequirementOutput {
@@ -63,10 +65,16 @@ export function matchEvidence(req: string, evidence: Evidence[], n = 3) {
     return { e, score: s / Math.sqrt(want.size + 4) };
   }).filter((x) => x.score > 0.45).sort((a, b) => b.score - a.score).slice(0, n);
 }
+const LEGAL = tokens("failure result results rejection rejected valid hold attach deadline evaluation further without copy copies current legally last give given show demonstrate");
+/** Share of the distinctive words of a requirement that an item covers. One shared word, such as "licence", is not proof. */
+function covers(req: string, e: Evidence) {
+  const want = [...tokens(req.replace(/^[A-Z]?\.?[\d.]+\s/, ""))].filter((t) => !LEGAL.has(t)), all = tokens(`${e.title} ${e.kind} ${e.body}`);
+  return want.length ? want.filter((t) => all.has(t)).length / want.length : 0;
+}
 /** The best matching proof, when that proof will have expired by the deadline and nothing newer replaces it. */
 export function expiringProof(quote: string, evidence: Evidence[], deadline: string | null): Evidence | null {
   const top = matchEvidence(quote, evidence, 1)[0]?.e;
-  if (!top || !expiredOn(top, deadline)) return null;
+  if (!top || covers(quote, top) < 0.6 || !expiredOn(top, deadline)) return null;
   const newer = evidence.some((e) => e.id !== top.id && !expiredOn(e, deadline) && similarity(e.title, top.title) >= 0.5);
   return newer ? null : top;
 }
@@ -116,8 +124,8 @@ export function ruleCritic(o: { draft: string; evidence_ids: string[]; quote: st
 }
 export function rulesDraft(req: Pick<Requirement, "type" | "source_quote">, evidence: Evidence[]): DraftIn {
   if (req.type === "Format" || req.type === "Submission") return { draft: "We will follow this instruction, and a named person will check it before submission.", evidence_ids: [], gaps: [] };
-  const m = matchEvidence(req.source_quote, evidence);
+  const m = matchEvidence(req.source_quote, evidence).filter((x) => covers(req.source_quote, x.e) >= 0.6);
   if (!m.length) return { draft: "", evidence_ids: [], gaps: [{ need: "proof for this requirement", owner_role: "Compliance" }] };
-  const use = /projects/i.test(req.source_quote) ? evidence.filter((e) => e.kind === "Past project") : m.slice(0, 1).map((x) => x.e);
+  const use = /projects/i.test(req.source_quote) && m.some((x) => x.e.kind === "Past project") ? evidence.filter((e) => e.kind === "Past project") : m.slice(0, 1).map((x) => x.e);
   return { draft: use.map((e) => e.body).join(" "), evidence_ids: use.map((e) => e.code), gaps: [] };
 }
