@@ -1,1 +1,558 @@
-{}
+{
+ "sample": {
+  "critic": {
+   "output": {
+    "results": [
+     {
+      "pass": true,
+      "reason": "The answer fully complies with the registration requirement and cites EV-01 accurately.",
+      "requirement_ref": "R1",
+      "offending_phrase": null
+     },
+     {
+      "pass": true,
+      "reason": "The answer correctly demonstrates three comparable projects naming clients and years using EV-04, EV-05, and EV-06.",
+      "requirement_ref": "R2",
+      "offending_phrase": null
+     },
+     {
+      "pass": true,
+      "reason": "The answer accurately provides the audited financial statements based on EV-02.",
+      "requirement_ref": "R3",
+      "offending_phrase": null
+     },
+     {
+      "pass": true,
+      "reason": "The answer correctly confirms professional indemnity insurance validity based on EV-10.",
+      "requirement_ref": "R4",
+      "offending_phrase": null
+     },
+     {
+      "pass": true,
+      "reason": "The technical approach correctly explains the offline synchronisation based on EV-04.",
+      "requirement_ref": "R5",
+      "offending_phrase": null
+     },
+     {
+      "pass": true,
+      "reason": "The answer includes the required CV details for Farhana Yasmin and Arif Chowdhury citing EV-07 and EV-08.",
+      "requirement_ref": "R6",
+      "offending_phrase": null
+     },
+     {
+      "pass": true,
+      "reason": "The answer properly identifies the missing data protection training information with an honest GAP.",
+      "requirement_ref": "R7",
+      "offending_phrase": null
+     },
+     {
+      "pass": true,
+      "reason": "The support plan correctly outlines the twelve-month support and response times citing EV-09.",
+      "requirement_ref": "R8",
+      "offending_phrase": null
+     },
+     {
+      "pass": true,
+      "reason": "The format promise requires no evidence and addresses the requirement correctly.",
+      "requirement_ref": "R9",
+      "offending_phrase": null
+     },
+     {
+      "pass": true,
+      "reason": "The submission deadline confirmation requires no evidence.",
+      "requirement_ref": "R10",
+      "offending_phrase": null
+     },
+     {
+      "pass": true,
+      "reason": "The format promise requires no evidence and correctly follows the instruction.",
+      "requirement_ref": "R11",
+      "offending_phrase": null
+     },
+     {
+      "pass": false,
+      "reason": "The answer uses a GAP for a certificate whose evidence is marked valid_on_deadline='no' instead of acknowledging that it relies on expired evidence per domain rules.",
+      "requirement_ref": "R12",
+      "offending_phrase": "[GAP: renewed ISO/IEC 27001 certificate valid on the deadline, from Compliance]"
+     }
+    ]
+   },
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T11:33:37.919Z"
+  },
+  "proposal": {
+   "output": {
+    "answers": [
+     {
+      "gaps": [],
+      "draft": "We are a legally registered private limited company in Bangladesh since 2014 and attach our certificate of incorporation and current trade licence for Nordlys Health Access Fund.",
+      "status": "draft",
+      "evidence_ids": [
+       "EV-01"
+      ],
+      "requirement_ref": "R1"
+     },
+     {
+      "gaps": [],
+      "draft": "We have completed three comparable web platform projects in the last five years: the clinic visit booking platform for Shapla Community Clinics in 2023, the relief grants portal for Padma Relief Network in 2024, and the skills learning platform for Jamuna Skills Trust in 2025.",
+      "status": "draft",
+      "evidence_ids": [
+       "EV-04",
+       "EV-05",
+       "EV-06"
+      ],
+      "requirement_ref": "R2"
+     },
+     {
+      "gaps": [],
+      "draft": "We provide our audited financial statements for our last two financial years, covering the periods from July 2024 to June 2025 and July 2025 to June 2026, both with unqualified audit opinions.",
+      "status": "draft",
+      "evidence_ids": [
+       "EV-02"
+      ],
+      "requirement_ref": "R3"
+     },
+     {
+      "gaps": [],
+      "draft": "We hold professional indemnity insurance covering software services, which remains valid on the submission deadline for Nordlys Health Access Fund.",
+      "status": "draft",
+      "evidence_ids": [
+       "EV-10"
+      ],
+      "requirement_ref": "R4"
+     },
+     {
+      "gaps": [],
+      "draft": "Our platform ensures continuous operation on unreliable connections by allowing staff to keep booking and working offline, as successfully implemented in our Shapla Community Clinics project. The platform automatically synchronises data once the connection returns.",
+      "status": "draft",
+      "evidence_ids": [
+       "EV-04"
+      ],
+      "requirement_ref": "R5"
+     },
+     {
+      "gaps": [],
+      "draft": "We include the CV of our project manager, Farhana Yasmin, who has 9 years of experience managing software projects including the Shapla Community Clinics and Jamuna Skills Trust projects. We also include the CV of our lead engineer, Arif Chowdhury.",
+      "status": "draft",
+      "evidence_ids": [
+       "EV-07",
+       "EV-08"
+      ],
+      "requirement_ref": "R6"
+     },
+     {
+      "gaps": [
+       {
+        "need": "data protection training descriptions and training records for all project staff",
+        "owner_role": "Compliance"
+       }
+      ],
+      "draft": "[GAP: data protection training descriptions and training records for all project staff, from Compliance]",
+      "status": "draft",
+      "evidence_ids": [],
+      "requirement_ref": "R7"
+     },
+     {
+      "gaps": [],
+      "draft": "We set out a twelve-month support plan providing a response within 4 hours for critical faults and within 1 working day for serious faults. Support operates Sunday to Thursday with an on-call engineer for critical faults.",
+      "status": "draft",
+      "evidence_ids": [
+       "EV-09"
+      ],
+      "requirement_ref": "R8"
+     },
+     {
+      "gaps": [],
+      "draft": "We confirm that our technical proposal will not exceed 20 pages, will use A4 paper, and will apply a font size of at least 11 points.",
+      "status": "draft",
+      "evidence_ids": [],
+      "requirement_ref": "R9"
+     },
+     {
+      "gaps": [],
+      "draft": "We confirm that our proposal will be uploaded to the Fund's tender portal no later than 26 February 2027 at 14:00 Copenhagen time (CET).",
+      "status": "draft",
+      "evidence_ids": [],
+      "requirement_ref": "R10"
+     },
+     {
+      "gaps": [],
+      "draft": "We confirm that our technical proposal will be submitted as a single PDF file in English and will not exceed 15 pages including diagrams.",
+      "status": "draft",
+      "evidence_ids": [],
+      "requirement_ref": "R11"
+     },
+     {
+      "gaps": [
+       {
+        "need": "renewed ISO/IEC 27001 certificate valid on the deadline",
+        "owner_role": "Compliance"
+       }
+      ],
+      "draft": "Our ISO/IEC 27001 certificate expires on 15 February 2027, which is prior to the submission deadline on 26 February 2027. [GAP: renewed ISO/IEC 27001 certificate valid on the deadline, from Compliance]",
+      "status": "draft",
+      "evidence_ids": [
+       "EV-03"
+      ],
+      "requirement_ref": "R12"
+     }
+    ]
+   },
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T11:33:18.695Z"
+  },
+  "repair": {
+   "output": {
+    "answers": [
+     {
+      "gaps": [
+       {
+        "need": "renewed ISO/IEC 27001 certificate valid on the submission deadline",
+        "owner_role": "Compliance"
+       }
+      ],
+      "draft": "We note that our ISO/IEC 27001 certificate expires on 15 February 2027 and is not valid on the submission deadline. [GAP: renewed ISO/IEC 27001 certificate valid on the submission deadline, from Compliance]",
+      "status": "draft",
+      "evidence_ids": [
+       "EV-03"
+      ],
+      "requirement_ref": "R12"
+     }
+    ]
+   },
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T11:33:39.916Z"
+  },
+  "requirement": {
+   "output": {
+    "buyer": "Nordlys Health Access Fund",
+    "title": "Clinic Appointment and Follow-up Platform",
+    "is_rfp": true,
+    "requirements": [
+     {
+      "ref": "R1",
+      "text": "Be a legally registered company and attach a copy of its registration certificate and current trade licence",
+      "type": "Mandatory",
+      "weight": null,
+      "location": "Section 2.1",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "The Bidder must be a legally registered company and shall attach a copy of its registration certificate and current trade licence.",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R2",
+      "text": "Demonstrate at least three comparable web platform projects completed in the last five years, naming the client and the year for each",
+      "type": "Mandatory",
+      "weight": null,
+      "location": "Section 2.2",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "The Bidder must demonstrate at least three comparable web platform projects completed in the last five years, naming the client and the year for each.",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R3",
+      "text": "Provide audited financial statements for its last two financial years",
+      "type": "Mandatory",
+      "weight": null,
+      "location": "Section 2.3",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "The Bidder shall provide audited financial statements for its last two financial years.",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R4",
+      "text": "Hold professional indemnity insurance that is valid on the submission deadline",
+      "type": "Mandatory",
+      "weight": null,
+      "location": "Section 2.4",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "The Bidder must hold professional indemnity insurance that is valid on the submission deadline.",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R5",
+      "text": "Explain how the platform will keep working on an unreliable connection and how data will be synchronised",
+      "type": "Scored",
+      "weight": 40,
+      "location": "Section 3.1",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "3.1 Technical approach (40 points): the proposal must explain how the platform will keep working on an unreliable connection and how data will be synchronised.",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R6",
+      "text": "Include the CV of a named project manager with at least eight years of experience and the CV of a lead engineer",
+      "type": "Scored",
+      "weight": 25,
+      "location": "Section 3.2",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "3.2 Team (25 points): the proposal must include the CV of a named project manager with at least eight years of experience and the CV of a lead engineer.",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R7",
+      "text": "Describe the data protection training given to all project staff in the last twelve months and attach the training records",
+      "type": "Scored",
+      "weight": 15,
+      "location": "Section 3.3",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "3.3 Data protection training (15 points): the proposal must describe the data protection training given to all project staff in the last twelve months and attach the training records.",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R8",
+      "text": "Set out a support plan for twelve months, with response times for critical faults",
+      "type": "Scored",
+      "weight": 20,
+      "location": "Section 3.4",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "3.4 Support (20 points): the proposal must set out a support plan for twelve months, with response times for critical faults.",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R9",
+      "text": "The technical proposal must not exceed 20 pages, using A4 paper and a font size of at least 11 points",
+      "type": "Format",
+      "weight": null,
+      "location": "Section 4.1",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "4.1 The technical proposal must not exceed 20 pages, using A4 paper and a font size of at least 11 points.",
+      "conflicts_with": [
+       "R12"
+      ]
+     },
+     {
+      "ref": "R10",
+      "text": "Proposals must be uploaded to the Fund's tender portal no later than 26 February 2027 at 14:00 Copenhagen time (CET)",
+      "type": "Submission",
+      "weight": null,
+      "location": "Section 5.1",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "Proposals must be uploaded to the Fund's tender portal no later than 26 February 2027 at 14:00 Copenhagen time (CET).",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R11",
+      "text": "The technical proposal must be a single PDF file in English and shall not exceed 15 pages including diagrams",
+      "type": "Format",
+      "weight": null,
+      "location": "Annex B.1",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "B.1 The technical proposal must be a single PDF file in English and shall not exceed 15 pages including diagrams.",
+      "conflicts_with": [
+       "R9"
+      ]
+     },
+     {
+      "ref": "R12",
+      "text": "Hold an ISO/IEC 27001 certificate that is valid on the submission deadline, and failure to provide it will result in rejection without further evaluation",
+      "type": "Mandatory",
+      "weight": null,
+      "location": "Annex C.1",
+      "confidence": 0.98,
+      "disqualifier": true,
+      "source_quote": "C.1 The Bidder must hold an ISO/IEC 27001 certificate that is valid on the submission deadline, and failure to provide it will result in rejection without further evaluation.",
+      "conflicts_with": []
+     }
+    ]
+   },
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T11:27:35.076Z"
+  }
+ },
+ "second": {
+  "critic": {
+   "output": {
+    "results": [
+     {
+      "pass": true,
+      "reason": "The answer correctly names the client and year for two comparable projects supported by the evidence.",
+      "requirement_ref": "R1",
+      "offending_phrase": null
+     },
+     {
+      "pass": true,
+      "reason": "The financial statements and periods match the valid evidence provided.",
+      "requirement_ref": "R2",
+      "offending_phrase": null
+     },
+     {
+      "pass": true,
+      "reason": "The missing policy and records are openly declared with a proper GAP.",
+      "requirement_ref": "R3",
+      "offending_phrase": null
+     },
+     {
+      "pass": false,
+      "reason": "The evidence states the support runs Sunday to Thursday, 9:00 to 18:00 with an on-call engineer, not at any time of day.",
+      "requirement_ref": "R4",
+      "offending_phrase": "at any time of day"
+     },
+     {
+      "pass": true,
+      "reason": "Promises to follow format rules require no evidence.",
+      "requirement_ref": "R5",
+      "offending_phrase": null
+     },
+     {
+      "pass": true,
+      "reason": "Promises to follow submission rules require no evidence.",
+      "requirement_ref": "R6",
+      "offending_phrase": null
+     }
+    ]
+   },
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T11:34:30.843Z"
+  },
+  "proposal": {
+   "output": {
+    "answers": [
+     {
+      "gaps": [],
+      "draft": "We have completed multiple comparable web platform projects for our clients within the last five years. These include the relief grants portal for Padma Relief Network, completed in 2024, and the skills learning platform for Jamuna Skills Trust, completed in 2025. We also delivered a clinic visit booking platform for Shapla Community Clinics in 2023.",
+      "status": "draft",
+      "evidence_ids": [
+       "EV-04",
+       "EV-05",
+       "EV-06"
+      ],
+      "requirement_ref": "R1"
+     },
+     {
+      "gaps": [],
+      "draft": "We provide our audited financial statements for our last two financial years, covering July 2024 to June 2025 and July 2025 to June 2026. Both sets of financial statements have received unqualified audit opinions, demonstrating our financial stability and compliance.",
+      "status": "draft",
+      "evidence_ids": [
+       "EV-02"
+      ],
+      "requirement_ref": "R2"
+     },
+     {
+      "gaps": [
+       {
+        "need": "Description of data protection training and training records",
+        "owner_role": "HR"
+       }
+      ],
+      "draft": "[GAP: description of data protection training and training records, from HR]",
+      "status": "draft",
+      "evidence_ids": [],
+      "requirement_ref": "R3"
+     },
+     {
+      "gaps": [],
+      "draft": "We confirm that our proposal will strictly adhere to all formatting requirements specified by Kestrel Coast Literacy Trust. The proposal will not exceed 10 pages in length, will be submitted as a single PDF file, and will be written entirely in English.",
+      "status": "draft",
+      "evidence_ids": [],
+      "requirement_ref": "R5"
+     },
+     {
+      "gaps": [],
+      "draft": "We confirm that our proposal will be submitted to Kestrel Coast Literacy Trust by email no later than 9 April 2027 at 17:00 London time, fully complying with your submission instructions.",
+      "status": "draft",
+      "evidence_ids": [],
+      "requirement_ref": "R6"
+     }
+    ]
+   },
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T11:34:20.576Z"
+  },
+  "requirement": {
+   "output": {
+    "buyer": "Kestrel Coast Literacy Trust",
+    "title": "Reading Progress Portal for Community Libraries",
+    "is_rfp": true,
+    "requirements": [
+     {
+      "ref": "R1",
+      "text": "Demonstrate at least two comparable web platform projects completed in the last five years, naming the client and the year for each.",
+      "type": "Mandatory",
+      "weight": null,
+      "location": "Section 2.1",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "The Bidder must demonstrate at least two comparable web platform projects completed in the last five years, naming the client and the year for each.",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R2",
+      "text": "Provide audited financial statements for the last two financial years.",
+      "type": "Mandatory",
+      "weight": null,
+      "location": "Section 2.2",
+      "confidence": 0.98,
+      "disqualifier": true,
+      "source_quote": "The Bidder shall provide audited financial statements for its last two financial years, and failure to provide them will result in rejection.",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R3",
+      "text": "Describe data protection training given to all project staff in the last twelve months and attach training records.",
+      "type": "Scored",
+      "weight": 20,
+      "location": "Section 2.3",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "Data protection training (20 points): the proposal must describe the data protection training given to all project staff in the last twelve months and attach the training records.",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R4",
+      "text": "Set out a support plan for twelve months, with response times for critical faults.",
+      "type": "Scored",
+      "weight": 30,
+      "location": "Section 2.4",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "Support (30 points): the proposal must set out a support plan for twelve months, with response times for critical faults.",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R5",
+      "text": "The proposal must not exceed 10 pages and shall be a single PDF file in English.",
+      "type": "Format",
+      "weight": null,
+      "location": "Section 3.1",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "The proposal must not exceed 10 pages and shall be a single PDF file in English.",
+      "conflicts_with": []
+     },
+     {
+      "ref": "R6",
+      "text": "Proposals must be received by email no later than 9 April 2027 at 17:00 London time.",
+      "type": "Submission",
+      "weight": null,
+      "location": "Section 3.2",
+      "confidence": 0.98,
+      "disqualifier": false,
+      "source_quote": "Proposals must be received by email no later than 9 April 2027 at 17:00 London time.",
+      "conflicts_with": []
+     }
+    ]
+   },
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "at": "2026-12-26T11:34:11.868Z"
+  }
+ }
+}
