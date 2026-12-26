@@ -36,7 +36,7 @@ One Next.js application serves the pages and the API. Postgres holds all state. 
 </svg>
 </div>
 
-The secret database key is used only for seeding, demo sessions and audit writes. All other reads and writes use the account's own permissions. Demo visitors use a shared demo account that stays on the server.
+The secret database key is used only for seeding, demo sessions, rate limits and audit writes. All other reads and writes use the account's own permissions. Demo visitors use a shared demo account that stays on the server.
 
 ## Agents and the loop
 

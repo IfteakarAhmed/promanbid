@@ -34,12 +34,13 @@ export function SourceText({ data, t, selected }: Props) {
   );
 }
 
-export function Matrix({ data, t, act, selected, pick }: Props) {
+export function Matrix(props: Props) {
+  const { data, t, act, selected, pick } = props;
   const { rfp, requirements } = data;
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const go = async (path: string, body: unknown) => { setBusy(true); await act(`/api/rfps/${rfp.id}/${path}`, body); setBusy(false); };
-  if (!requirements.length) return <p className="card" aria-live="polite">Reading the document. Requirements appear here in a few seconds.</p>;
+  if (!requirements.length) return <div className="space-y-4"><p className="card" aria-live="polite">The words that signal an obligation are already marked in the text. The AI is now sorting them into a matrix.</p><div className="lg:hidden"><SourceText {...props} /></div></div>;
   const sorted = [...requirements].sort((a, b) => Number(b.disqualifier) - Number(a.disqualifier) || a.position - b.position);
   const left = requirements.filter((r) => !r.reviewed_at).length;
   const changes = data.addenda.flatMap((a) => a.changes.map((c) => ({ ...c, n: a.number })));
